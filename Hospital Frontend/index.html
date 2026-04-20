@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hospital Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Hospital Management System</h1>
+
+<!-- PATIENT -->
+<h2>Add Patient</h2>
+<input id="pname" placeholder="Name">
+<input id="page" type="number" placeholder="Age">
+<input id="pdisease" placeholder="Disease">
+<button onclick="addPatient()">Add Patient</button>
+
+<h2>Patients</h2>
+<table id="ptable"></table>
+
+<hr>
+
+<!-- DOCTOR -->
+<h2>Add Doctor</h2>
+<input id="dname" placeholder="Doctor Name">
+<input id="dspec" placeholder="Specialization">
+<button onclick="addDoctor()">Add Doctor</button>
+
+<h2>Doctors</h2>
+<table id="dtable"></table>
+
+<hr>
+
+<!-- APPOINTMENT -->
+<h2>Book Appointment</h2>
+<input id="pid" placeholder="Patient ID">
+<input id="did" placeholder="Doctor ID">
+<input id="date" type="Date" placeholder="Date">
+<button onclick="addAppointment()">Book</button>
+
+<h2>Appointments</h2>
+<table id="atable"></table>
+
+<script src="script.js"></script>
+
+</body>
+</html>
